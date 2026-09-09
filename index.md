@@ -50,7 +50,7 @@ Tableaux implements the [ACM policy against harassment](https://www.acm.org/abou
 
 ---
 
-##Contact 
+## Contact 
 
 You can contact the members of the Steering Committee by [e-mail](mailto:e.pimentel@ucl.ac.uk). 
 
