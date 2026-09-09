@@ -41,6 +41,12 @@ Topics of interest include (but are not restricted to):
 * new calculi and methods for theorem proving in classical and non-classical logics (e.g., modal, intuitionistic, linear, temporal)
 * systems, tools, implementations and applications (e.g., verification)
 
+---
+
+## Policy against harassment
+
+Tableaux implements the [ACM policy against harassment](https://www.acm.org/about-acm/policy-against-harassment).
+
 
 _Contact_: You can contact the members of the Steering Committee by [e-mail](mailto:e.pimentel@ucl.ac.uk). 
 
