@@ -48,5 +48,9 @@ Topics of interest include (but are not restricted to):
 Tableaux implements the [ACM policy against harassment](https://www.acm.org/about-acm/policy-against-harassment).
 
 
-_Contact_: You can contact the members of the Steering Committee by [e-mail](mailto:e.pimentel@ucl.ac.uk). 
+---
+
+##Contact 
+
+You can contact the members of the Steering Committee by [e-mail](mailto:e.pimentel@ucl.ac.uk). 
 
