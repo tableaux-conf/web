@@ -29,7 +29,7 @@ Elected members:
 Ex officio members:
 
 <ul>  
-  <li><a href="https://cs.ioc.ee/~tarmo/">Tarmo Uustalu</a>
+  <li><a href="https://cs.ioc.ee/~tarmo/">Tarmo Uustalu</a>,
     Reykjavik University (representative of TABLEAUX 2025)</li>
   <li><a href="https://sites.google.com/view/saranegri/home">Sara Negri</a>,
         Università degli Studi di Genova (representative of IJCAR 2026)</li> 
