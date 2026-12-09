@@ -31,12 +31,14 @@ Ex officio members:
 <ul>  
   <li><a href="https://cs.ioc.ee/~tarmo/">Tarmo Uustalu</a>
     Reykjavik University (representative of TABLEAUX 2025)</li>
-    <li><a href="http://www.cs.man.ac.uk/~schmidt/">Renate Schmidt</a>,
-        University of Manchester (representative of IJCAR 2024)</li>
+  <li><a href="https://sites.google.com/view/saranegri/home">Sara Negri</a>,
+        Università degli Studi di Genova (representative of IJCAR 2026)</li> 
 </ul>
 
 Previous members:
 <ul>
+  <li><a href="http://www.cs.man.ac.uk/~schmidt/">Renate Schmidt</a>,
+        University of Manchester (ex officio -- representative of IJCAR 2024)</li>
 <li> <a href="https://cic.unb.br/~nalon/">Cl&aacute;udia Nalon</a>,
        University of Bras&iacute;lia (2020 -- 2024)</li>
 </ul>
